@@ -1,0 +1,35 @@
+# Build output
+obj-intel64/
+*.o
+*.out
+
+# Compiled executables
+sample
+test
+test1
+test2
+advanced_test
+test_new
+test_new2
+test_new3
+testadd
+testcal
+testimp
+testimp2
+testsample
+test_end
+test_end2
+
+# Generated traces
+trace*.txt
+execution_trace.txt
+
+# Archives
+*.zip
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store

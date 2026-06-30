@@ -1,0 +1,30 @@
+==============================
+   PINTool MEMORY PROFILER
+==============================
+
+Total Functions : 18
+Total Leaks     : 2036 Bytes
+Max Stack Usage : 85944 Bytes
+Peak Instrs     : 325044867
+Double Frees    : 0
+Invalid Frees   : 0
+
+Function                      Alloc       Freed       Active      Stack       Instrs         Leak
+_init                         0           0           0           8           7              NO
+_start                        0           0           0           0           148            NO
+deregister_tm_clones          0           0           0           0           4              NO
+register_tm_clones            0           0           0           0           9              NO
+__do_global_dtors_aux         0           0           0           16          148            NO
+frame_dummy                   0           0           0           0           8761           NO
+normalMemoryOps               1000        1000        0           368         1255           NO
+leakyFunction                 1112        100         1012        384         3729           YES
+bigStackFunction              0           0           0           16768       247537         NO
+recursiveFunction             0           0           0           85928       898            NO
+testDeepStack                 0           0           0           85944       912            NO
+heavyComputation              0           0           0           3160        325044867      NO
+level3                        0           0           0           4120        16             NO
+level2                        0           0           0           6200        15             NO
+level1                        0           0           0           7256        15             NO
+nestedStackTest               0           0           0           7272        901            NO
+main                          1024        0           1024        3176        12364          YES
+_fini                         0           0           0           0           4              NO
